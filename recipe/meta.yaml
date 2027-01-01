@@ -13,6 +13,7 @@ source:
   patches:
     - patches/0001-use-env-ar.patch
     - patches/0002-use-env-ranlib.patch
+    - patches/0003-use-environment-AR-RANLIB-for-mods.patch
 
 build:
   number: 0
